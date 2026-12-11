@@ -1,4 +1,5 @@
 /// Devuelve un vector con todos los números primos menores o iguales a `limite`.
+/// Impleción del algoritmo de eratostenes para la generación de números primos.
 pub fn criba_eratostenes(limite: usize) -> Vec<usize> {
     if limite < 2 {
         return Vec::new();
@@ -28,6 +29,7 @@ pub fn criba_eratostenes(limite: usize) -> Vec<usize> {
         .collect()
 }
 
+///Unit tests
 #[cfg(test)]
 mod tests {
     use super::*;
