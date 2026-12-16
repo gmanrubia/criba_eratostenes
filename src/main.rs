@@ -2,6 +2,8 @@ use criba_eratostenes::criba_eratostenes;
 use std::env;
 use std::time::Instant;
 
+
+
 fn main() {
     // Lee el límite desde los argumentos de consola o usa 100 por defecto
     let args: Vec<String> = env::args().collect();
