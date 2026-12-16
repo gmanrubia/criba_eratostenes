@@ -5,6 +5,11 @@ pub fn criba_eratostenes(limite: usize) -> Vec<usize> {
         return Vec::new();
     }
 
+
+
+//HOLA MUNDO
+
+
     // Creamos un vector donde el índice representa al número
     let mut es_primo = vec![true; limite + 1];
     es_primo[0] = false;
